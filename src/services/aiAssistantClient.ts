@@ -26,6 +26,7 @@ export function sanitizeUserText(text: unknown, maxLen = 400): string {
 }
 
 export function getSessionGeminiKey(): string {
+  if (typeof import.meta !== 'undefined' && import.meta.env?.MODE === 'test') return '';
   const envKey = (typeof import.meta !== 'undefined' && import.meta.env?.VITE_GEMINI_API_KEY) || '';
   if (envKey && envKey !== 'your_gemini_api_key_here') return envKey;
   if (typeof window === 'undefined') return '';
