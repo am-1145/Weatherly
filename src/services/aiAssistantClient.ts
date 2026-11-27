@@ -19,9 +19,9 @@ const SESSION_KEY_STORAGE = 'taajihawa_session_gemini_key';
 const AI_TIMEOUT_MS = 8500;
 const GEMINI_MODELS = [
   (typeof import.meta !== 'undefined' && import.meta.env?.VITE_GEMINI_MODEL) || '',
+  'gemini-3.8-flash',
   'gemini-2.5-flash',
   'gemini-2.5-flash-lite',
-  'gemini-flash-latest',
 ].filter((m, i, arr) => Boolean(m) && arr.indexOf(m) === i);
 
 export function sanitizeUserText(text: unknown, maxLen = 400): string {
