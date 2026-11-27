@@ -15,9 +15,14 @@ import type {
   Language,
 } from '@/types';
 
-const SESSION_KEY_STORAGE = 'Taaji Hawa_session_gemini_key';
+const SESSION_KEY_STORAGE = 'taajihawa_session_gemini_key';
 const AI_TIMEOUT_MS = 8500;
-const GEMINI_MODEL = 'gemini-2.0-flash';
+const GEMINI_MODELS = [
+  (typeof import.meta !== 'undefined' && import.meta.env?.VITE_GEMINI_MODEL) || '',
+  'gemini-2.5-flash',
+  'gemini-2.5-flash-lite',
+  'gemini-flash-latest',
+].filter((m, i, arr) => Boolean(m) && arr.indexOf(m) === i);
 
 export function sanitizeUserText(text: unknown, maxLen = 400): string {
   if (typeof text !== 'string') return '';
@@ -53,20 +58,32 @@ export function setSessionGeminiKey(key: string): void {
 
 async function generateWithTimeout(apiKey: string, prompt: string): Promise<string> {
   const client = new GoogleGenerativeAI(apiKey);
-  const model = client.getGenerativeModel({ model: GEMINI_MODEL });
+  let lastErr: unknown;
 
-  let timer: ReturnType<typeof setTimeout> | undefined;
-  try {
-    const result = await Promise.race([
-      model.generateContent(prompt),
-      new Promise<never>((_, reject) => {
-        timer = setTimeout(() => reject(new Error('Gemini request timed out')), AI_TIMEOUT_MS);
-      }),
-    ]);
-    return result.response.text();
-  } finally {
-    if (timer) clearTimeout(timer);
+  for (const modelName of GEMINI_MODELS) {
+    const model = client.getGenerativeModel({ model: modelName });
+    let timer: ReturnType<typeof setTimeout> | undefined;
+    try {
+      const result = await Promise.race([
+        model.generateContent(prompt),
+        new Promise<never>((_, reject) => {
+          timer = setTimeout(() => reject(new Error('Gemini request timed out')), AI_TIMEOUT_MS);
+        }),
+      ]);
+      return result.response.text();
+    } catch (err) {
+      lastErr = err;
+      const msg = err instanceof Error ? err.message : String(err);
+      // Only try next model on 404 / not-found model errors
+      if (!msg.includes('404') && !msg.toLowerCase().includes('not found')) {
+        throw err;
+      }
+    } finally {
+      if (timer) clearTimeout(timer);
+    }
   }
+
+  throw lastErr instanceof Error ? lastErr : new Error('No available Gemini model succeeded');
 }
 
 function formatVulnerabilitySummary(household: HouseholdProfile): string {
