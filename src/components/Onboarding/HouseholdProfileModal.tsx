@@ -5,7 +5,7 @@
 
 import { memo, useEffect, useState } from 'react';
 import { useAppContext } from '@/context/AppContext';
-import { apiService } from '@/services/apiService';
+import { airQualityClient } from '@/services/airQualityClient';
 import type {
   BudgetTier,
   GeoLocationResult,
@@ -72,7 +72,7 @@ export const HouseholdProfileModal = memo(function HouseholdProfileModal() {
     if (!cityQuery.trim()) return;
     setIsSearching(true);
     try {
-      const res = await apiService.searchLocations(cityQuery);
+      const res = await airQualityClient.searchLocations(cityQuery);
       setSearchResults(res.results);
     } catch {
       setSearchResults(PRESET_CITIES);

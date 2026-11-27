@@ -6,7 +6,7 @@
 import { memo, useMemo, useState } from 'react';
 import { useAppContext } from '@/context/AppContext';
 import { calculateCommunityOffset } from '@/lib/airQualityMath';
-import { apiService } from '@/services/apiService';
+import { aiAssistantClient } from '@/services/aiAssistantClient';
 
 export const CommunityView = memo(function CommunityView() {
   const { pledges, togglePledge, environment, language } = useAppContext();
@@ -24,7 +24,7 @@ export const CommunityView = memo(function CommunityView() {
   const handleGenerateAdvisory = async () => {
     setIsGenerating(true);
     try {
-      const text = await apiService.generateEmergencyAdvisory(environment, language);
+      const text = await aiAssistantClient.generateEmergencyAdvisory(environment, language);
       setAdvisory(text);
     } catch {
       setAdvisory(
