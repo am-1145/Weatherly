@@ -1,0 +1,106 @@
+@import "tailwindcss";
+
+@variant dark (&:where(.dark, .dark *, [data-theme="dark"], [data-theme="dark"] *));
+
+/* ============================================================
+   AirNest Design System
+   Warm off-white canvas, deep navy ink, muted sage-teal accent
+   WCAG 2.2 Level AA compliant contrast & reduced-motion support
+   ============================================================ */
+
+:root {
+  color-scheme: light;
+  --an-bg: #faf8f5;
+  --an-surface: #ffffff;
+  --an-surface-soft: #f3efe8;
+  --an-border: #e4ded3;
+  --an-border-strong: #cbd5e1;
+  --an-ink: #172133;
+  --an-ink-secondary: #334155;
+  --an-ink-muted: #526075;
+  --an-accent: #0f766e;
+  --an-accent-hover: #115e59;
+  --an-accent-soft: #e6f4f1;
+  --an-amber: #b45309;
+  --an-amber-soft: #fef3c7;
+  --an-danger: #b91c1c;
+  --an-danger-soft: #fee2e2;
+
+  /* Compatibility tokens for shared helpers */
+  --stadium-green: #0f766e;
+}
+
+:root[data-theme="dark"],
+.dark {
+  color-scheme: dark;
+  --an-bg: #0f1622;
+  --an-surface: #161f2e;
+  --an-surface-soft: #1d283a;
+  --an-border: #2a364a;
+  --an-border-strong: #3b4b63;
+  --an-ink: #f4f6f9;
+  --an-ink-secondary: #cbd5e1;
+  --an-ink-muted: #94a3b8;
+  --an-accent: #2dd4bf;
+  --an-accent-hover: #14b8a6;
+  --an-accent-soft: rgba(20, 184, 166, 0.14);
+  --an-amber: #fbbf24;
+  --an-amber-soft: rgba(245, 158, 11, 0.16);
+  --an-danger: #f87171;
+  --an-danger-soft: rgba(239, 68, 68, 0.16);
+
+  --stadium-green: #2dd4bf;
+}
+
+body {
+  background-color: var(--an-bg);
+  color: var(--an-ink);
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  line-height: 1.5;
+}
+
+h1, h2, h3, h4 {
+  font-family: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+}
+
+.font-mono {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Editorial card surface without heavy glassmorphism */
+.an-card {
+  background-color: var(--an-surface);
+  border: 1px solid var(--an-border);
+  border-radius: 1rem;
+  box-shadow: 0 1px 2px rgba(23, 33, 51, 0.04);
+}
+
+.an-card-soft {
+  background-color: var(--an-surface-soft);
+  border: 1px solid var(--an-border);
+  border-radius: 0.875rem;
+}
+
+/* WCAG SC 2.4.7 Focus Visible */
+:focus-visible {
+  outline: 2px solid var(--an-accent);
+  outline-offset: 2px;
+}
+
+/* Respect user & app reduced-motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+.reduced-motion *,
+.reduced-motion *::before,
+.reduced-motion *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+}
