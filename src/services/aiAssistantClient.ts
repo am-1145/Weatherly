@@ -73,9 +73,17 @@ async function generateWithTimeout(apiKey: string, prompt: string): Promise<stri
       return result.response.text();
     } catch (err) {
       lastErr = err;
-      const msg = err instanceof Error ? err.message : String(err);
-      // Only try next model on 404 / not-found model errors
-      if (!msg.includes('404') && !msg.toLowerCase().includes('not found')) {
+      const msg = err instanceof Error ? err.message.toLowerCase() : String(err).toLowerCase();
+      // Try next fallback model on 404, 429, 500, 503, or transient availability errors
+      const shouldTryNext =
+        msg.includes('404') ||
+        msg.includes('not found') ||
+        msg.includes('503') ||
+        msg.includes('500') ||
+        msg.includes('429') ||
+        msg.includes('unavailable') ||
+        msg.includes('overloaded');
+      if (!shouldTryNext) {
         throw err;
       }
     } finally {
