@@ -22,13 +22,13 @@ function safeParse<T>(raw: string | null, fallback: T): T {
 }
 
 const STORAGE_KEYS = {
-  HOUSEHOLD: 'airnest_household_v1',
-  DAILY_PLAN: 'airnest_daily_plan_v1',
-  LAST_DECISION: 'airnest_last_decision_v1',
-  ROOMS: 'airnest_rooms_v1',
-  PLEDGES: 'airnest_pledges_v1',
-  COMMUTE_SWAPS: 'airnest_commute_swaps_v1',
-  THEME: 'airnest_theme_v1',
+  HOUSEHOLD: 'Taaji Hawa_household_v1',
+  DAILY_PLAN: 'Taaji Hawa_daily_plan_v1',
+  LAST_DECISION: 'Taaji Hawa_last_decision_v1',
+  ROOMS: 'Taaji Hawa_rooms_v1',
+  PLEDGES: 'Taaji Hawa_pledges_v1',
+  COMMUTE_SWAPS: 'Taaji Hawa_commute_swaps_v1',
+  THEME: 'Taaji Hawa_theme_v1',
 } as const;
 
 export const storageService = {

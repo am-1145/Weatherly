@@ -1,6 +1,6 @@
 // ============================================================
 // src/context/AppContext.tsx
-// Global state provider for AirNest (100% Frontend-Only)
+// Global state provider for Taaji Hawa (100% Frontend-Only)
 // ============================================================
 /* oxlint-disable react/only-export-components */
 

@@ -1,13 +1,13 @@
-# Accessibility Standards & WCAG 2.2 AA Compliance — AirNest
+# Accessibility Standards & WCAG 2.2 AA Compliance — Taaji Hawa
 
 > **Standard:** WCAG 2.2 Level AA Full Compliance  
-> **Application:** AirNest — Household Clean-Air & Low-Emission Companion  
+> **Application:** Taaji Hawa — Household Clean-Air & Low-Emission Companion  
 
 ---
 
 ## 1. Compliance Baseline & Core Principles
 
-AirNest is engineered from the ground up to comply with **WCAG 2.2 Level AA**, ensuring barrier-free access for families, elderly citizens, and assistive technology users navigating urban air pollution:
+Taaji Hawa is engineered from the ground up to comply with **WCAG 2.2 Level AA**, ensuring barrier-free access for families, elderly citizens, and assistive technology users navigating urban air pollution:
 
 - **Perceivable:** All visual graphs (such as the 7-hour trend sparkline) include structured `.sr-only` text twins; color is never used as the sole indicator of status.
 - **Operable:** Complete keyboard traversability (`Tab`, `Shift+Tab`, `ArrowLeft/Right`, `Home`, `End`, `Enter`, `Escape`), skip-to-content link, and visible focus outlines.
@@ -19,9 +19,9 @@ AirNest is engineered from the ground up to comply with **WCAG 2.2 Level AA**, e
 ## 2. Semantic Landmark Structure
 
 ```html
-<header role="banner" aria-label="AirNest navigation header">
+<header role="banner" aria-label="Taaji Hawa navigation header">
   <nav aria-label="Primary sections">
-    <div role="tablist" aria-label="AirNest views">
+    <div role="tablist" aria-label="Taaji Hawa views">
       <button role="tab" id="nav-tab-today" aria-selected="true" ...>Today</button>
       <button role="tab" id="nav-tab-indoor" aria-selected="false" ...>Home & Indoor</button>
       <button role="tab" id="nav-tab-impact" aria-selected="false" ...>Impact & Routine</button>
@@ -88,6 +88,6 @@ All visual SVGs are paired with screen-reader text twins:
 ## 5. Reduced-Motion & Contrast Modes
 
 1. **`prefers-reduced-motion`:**
-   AirNest honors the user's OS-level motion preference and provides an in-app accessibility mode switch that reduces transition and animation durations to `0.01ms`.
+   Taaji Hawa honors the user's OS-level motion preference and provides an in-app accessibility mode switch that reduces transition and animation durations to `0.01ms`.
 2. **High-Contrast Mode:**
    Adds high-contrast borders and elevated text contrast across all components.

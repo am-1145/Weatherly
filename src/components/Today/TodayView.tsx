@@ -81,7 +81,7 @@ export const TodayView = memo(function TodayView() {
         >
           <div>
             <h2 className="text-sm font-bold text-[var(--an-ink)]">
-              Tailor AirNest to your household
+              Tailor Taaji Hawa to your household
             </h2>
             <p className="text-xs text-[var(--an-ink-muted)] mt-0.5">
               Set your neighborhood, children or elderly members, home size, and budget tier for personalized guidance.

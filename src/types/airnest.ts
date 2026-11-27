@@ -1,6 +1,6 @@
 // ============================================================
-// src/types/airnest.ts
-// Self-contained domain types for AirNest
+// src/types/Taaji Hawa.ts
+// Self-contained domain types for Taaji Hawa
 // ============================================================
 
 export enum AQICategory {

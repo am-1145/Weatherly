@@ -1,13 +1,13 @@
-# Code Quality Manifest — AirNest
+# Code Quality Manifest — Taaji Hawa
 
 > **Evaluation Pillar:** Code Quality & Engineering Standards  
-> **Application:** AirNest — Household Clean-Air & Low-Emission Companion  
+> **Application:** Taaji Hawa — Household Clean-Air & Low-Emission Companion  
 
 ---
 
 ## 1. Architectural Layer Segregation
 
-AirNest enforces clean separation of concerns across a modular directory structure:
+Taaji Hawa enforces clean separation of concerns across a modular directory structure:
 
 ```text
 src/

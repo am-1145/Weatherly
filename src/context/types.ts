@@ -1,6 +1,6 @@
 // ============================================================
 // src/context/types.ts
-// Type definitions for AirNest Global AppContext
+// Type definitions for Taaji Hawa Global AppContext
 // ============================================================
 
 import type {

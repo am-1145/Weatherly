@@ -15,7 +15,7 @@ import type {
   Language,
 } from '@/types';
 
-const SESSION_KEY_STORAGE = 'airnest_session_gemini_key';
+const SESSION_KEY_STORAGE = 'Taaji Hawa_session_gemini_key';
 const AI_TIMEOUT_MS = 8500;
 const GEMINI_MODEL = 'gemini-2.0-flash';
 
@@ -321,7 +321,7 @@ export const aiAssistantClient = {
 
     if (apiKey && safeQuestion) {
       try {
-        const prompt = `You are AirNest, a calm, practical household clean-air companion.
+        const prompt = `You are Taaji Hawa, a calm, practical household clean-air companion.
 Answer using ONLY the provided household profile and environmental data. Never fabricate live AQI values.
 Respond in language code "${language}".
 

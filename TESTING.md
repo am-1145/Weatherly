@@ -1,13 +1,13 @@
-# Testing Standards & QA Automation Manifest — AirNest
+# Testing Standards & QA Automation Manifest — Taaji Hawa
 
 > **Standard:** 100% Pass Rate Across Multi-Tier Automated Suites  
-> **Application:** AirNest — Household Clean-Air & Low-Emission Companion  
+> **Application:** Taaji Hawa — Household Clean-Air & Low-Emission Companion  
 
 ---
 
 ## 1. Test Architecture
 
-AirNest implements automated testing using **Vitest** configured with **JSDOM** and **Testing Library** (`@testing-library/react`, `@testing-library/jest-dom`, `@testing-library/dom`):
+Taaji Hawa implements automated testing using **Vitest** configured with **JSDOM** and **Testing Library** (`@testing-library/react`, `@testing-library/jest-dom`, `@testing-library/dom`):
 
 ```text
 src/test/

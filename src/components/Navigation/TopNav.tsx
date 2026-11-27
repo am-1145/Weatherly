@@ -72,7 +72,7 @@ export const TopNav = memo(function TopNav() {
   return (
     <header
       role="banner"
-      aria-label="AirNest navigation header"
+      aria-label="Taaji Hawa navigation header"
       className="sticky top-0 z-30 bg-[var(--an-surface)]/95 backdrop-blur-sm border-b border-[var(--an-border)]"
     >
       <div className="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
@@ -83,11 +83,11 @@ export const TopNav = memo(function TopNav() {
               className="w-9 h-9 rounded-xl bg-[#0f766e] text-white flex items-center justify-center font-bold text-sm shadow-xs"
               aria-hidden="true"
             >
-              AN
+              TH
             </span>
             <div className="leading-tight">
               <span className="font-bold text-base tracking-tight text-[var(--an-ink)] block">
-                AirNest
+                Taaji Hawa
               </span>
               <span className="text-[11px] text-[var(--an-ink-muted)] hidden sm:block">
                 Clean-Air Companion
@@ -120,7 +120,7 @@ export const TopNav = memo(function TopNav() {
 
         {/* Desktop Tab Navigation */}
         <nav aria-label="Primary sections" className="hidden lg:flex items-center">
-          <div role="tablist" aria-label="AirNest views" className="flex items-center gap-1">
+          <div role="tablist" aria-label="Taaji Hawa views" className="flex items-center gap-1">
             {NAV_ITEMS.map((item, idx) => {
               const selected = activeView === item.id;
               return (

@@ -1,6 +1,6 @@
 // ============================================================
 // src/test/dom.test.tsx
-// User Event & Interaction Tests for AirNest
+// User Event & Interaction Tests for Taaji Hawa
 // ============================================================
 
 import { describe, it, expect } from 'vitest';

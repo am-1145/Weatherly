@@ -1,8 +1,8 @@
-# Problem Statement Alignment & Requirements Traceability Matrix (RTM) — AirNest
+# Problem Statement Alignment & Requirements Traceability Matrix (RTM) — Taaji Hawa
 
 > **Evaluation Pillar:** Problem Statement Alignment  
 > **Challenge:** Urban Air Quality & Winter Smog Resilience  
-> **Application:** AirNest — Household Clean-Air & Low-Emission Companion  
+> **Application:** Taaji Hawa — Household Clean-Air & Low-Emission Companion  
 
 ---
 
@@ -14,9 +14,9 @@
 
 ## 2. Requirements Traceability Matrix (RTM)
 
-| Req ID | Original Problem Requirement | Target Persona | AirNest Implementation File | Status |
+| Req ID | Original Problem Requirement | Target Persona | Taaji Hawa Implementation File | Status |
 |---|---|---|---|---|
-| **REQ-01** | Personalized household profile (location, members, home size, budget) | Caregivers / Families | `src/components/Onboarding/HouseholdProfileModal.tsx`, `src/types/airnest.ts` | ✅ Verified |
+| **REQ-01** | Personalized household profile (location, members, home size, budget) | Caregivers / Families | `src/components/Onboarding/HouseholdProfileModal.tsx`, `src/types/Taaji Hawa.ts` | ✅ Verified |
 | **REQ-02** | Live regional air quality and meteorological boundary-layer inversion detection | All Citizens | `src/services/airQualityClient.ts`, `src/components/Today/TodayView.tsx` | ✅ Verified |
 | **REQ-03** | Transparent data provenance and freshness labeling (never fabricating live numbers) | Public Health Users | `src/components/Today/TodayView.tsx`, `src/services/airQualityClient.ts` | ✅ Verified |
 | **REQ-04** | AI daily decision assistant answering practical family questions with 8-part explainability | Vulnerable Families | `src/services/aiAssistantClient.ts`, `src/components/Today/TodayView.tsx` | ✅ Verified |

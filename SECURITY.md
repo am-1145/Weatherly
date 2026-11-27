@@ -1,13 +1,13 @@
-# Security Architecture & OWASP Defense Blueprint — AirNest
+# Security Architecture & OWASP Defense Blueprint — Taaji Hawa
 
 > **Standard:** Client-Side Defense-in-Depth & Privacy-First Architecture  
-> **Application:** AirNest — Household Clean-Air & Low-Emission Companion  
+> **Application:** Taaji Hawa — Household Clean-Air & Low-Emission Companion  
 
 ---
 
 ## 1. Zero-Secrets Architecture
 
-AirNest is engineered as a 100% frontend-first application:
+Taaji Hawa is engineered as a 100% frontend-first application:
 
 1. **Zero Hardcoded Secrets in Source Code:**
    No private keys or credentials are baked into client bundles. The application works completely offline or without an API key using its deterministic expert engine.
@@ -40,7 +40,7 @@ export function sanitizeUserText(text: unknown, maxLen = 400): string {
 ## 3. Data Privacy & Local Storage Protection
 
 1. **No Cloud Account or Tracking Database:**
-   AirNest requires no signup or login. Household data resides strictly on the user's device in browser `localStorage`.
+   Taaji Hawa requires no signup or login. Household data resides strictly on the user's device in browser `localStorage`.
 2. **Defensive Deserialization (`safeParse<T>`):**
    Corrupted or malformed browser storage fails safely to default values without throwing uncaught exceptions.
 3. **Privacy-Preserving Community Intelligence:**

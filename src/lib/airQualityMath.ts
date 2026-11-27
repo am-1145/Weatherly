@@ -1,6 +1,6 @@
 // ============================================================
 // src/lib/airQualityMath.ts
-// Pure deterministic calculation helpers for AirNest
+// Pure deterministic calculation helpers for Taaji Hawa
 // ============================================================
 
 import {

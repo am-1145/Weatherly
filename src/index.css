@@ -3,7 +3,7 @@
 @variant dark (&:where(.dark, .dark *, [data-theme="dark"], [data-theme="dark"] *));
 
 /* ============================================================
-   AirNest Design System
+   Taaji Hawa Design System
    Warm off-white canvas, deep navy ink, muted sage-teal accent
    WCAG 2.2 Level AA compliant contrast & reduced-motion support
    ============================================================ */

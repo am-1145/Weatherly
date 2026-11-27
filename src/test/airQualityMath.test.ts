@@ -1,6 +1,6 @@
 // ============================================================
 // src/test/airQualityMath.test.ts
-// Unit tests for AirNest pure deterministic mathematical calculations
+// Unit tests for Taaji Hawa pure deterministic mathematical calculations
 // ============================================================
 
 import { describe, it, expect } from 'vitest';

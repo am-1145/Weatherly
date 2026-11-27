@@ -1,7 +1,7 @@
-# Efficiency & Performance Blueprint — AirNest
+# Efficiency & Performance Blueprint — Taaji Hawa
 
 > **Standard:** Zero-Bloat Bundle & Sub-Second Initial Load  
-> **Application:** AirNest — Household Clean-Air & Low-Emission Companion  
+> **Application:** Taaji Hawa — Household Clean-Air & Low-Emission Companion  
 
 ---
 
@@ -9,7 +9,7 @@
 
 External charting libraries (such as Chart.js, Recharts, or D3) typically add 150–350 kB of minified JavaScript to the initial payload.
 
-AirNest eliminates external charting dependencies completely:
+Taaji Hawa eliminates external charting dependencies completely:
 - Trends are authored as lightweight, inline responsive SVGs (`<polyline>` with normalized coordinate projection).
 - Every visual graphic is paired with an accessible `.sr-only` text twin, achieving both ultra-low payload and 100% screen-reader accessibility.
 
@@ -49,7 +49,7 @@ dist/assets/vendor-react-BZsu0qh8.js   219.15 kB │ gzip: 67.89 kB
 
 ## 4. In-Memory Response Caching
 
-AirNest avoids redundant network requests to Open-Meteo:
+Taaji Hawa avoids redundant network requests to Open-Meteo:
 - Geocoding results: Cached in-memory with a 30-minute TTL.
 - Environmental snapshots: Cached by rounded coordinates with a 5-minute TTL.
 - Latency on warm cache hits: **< 1ms**.

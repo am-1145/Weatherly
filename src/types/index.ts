@@ -1,6 +1,6 @@
 // ============================================================
 // src/types/index.ts
-// Barrel export for AirNest domain types
+// Barrel export for Taaji Hawa domain types
 // ============================================================
 
 export * from './airnest';

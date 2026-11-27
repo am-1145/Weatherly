@@ -1,6 +1,6 @@
 // ============================================================
 // src/test/rendering.test.tsx
-// Accessibility & Component Rendering Tests for AirNest
+// Accessibility & Component Rendering Tests for Taaji Hawa
 // ============================================================
 
 import { describe, it, expect } from 'vitest';
@@ -12,14 +12,14 @@ import { IndoorView } from '@/components/Indoor/IndoorView';
 import { ImpactView } from '@/components/Impact/ImpactView';
 import { CommunityView } from '@/components/Community/CommunityView';
 
-describe('AirNest App Layout Rendering', () => {
+describe('Taaji Hawa App Layout Rendering', () => {
   it('renders App shell with header landmark, primary tablist, and footer', () => {
     render(<App />);
 
-    expect(screen.getByRole('banner', { name: /AirNest navigation header/i })).toBeInTheDocument();
-    expect(screen.getByRole('tablist', { name: /AirNest views/i })).toBeInTheDocument();
+    expect(screen.getByRole('banner', { name: /Taaji Hawa navigation header/i })).toBeInTheDocument();
+    expect(screen.getByRole('tablist', { name: /Taaji Hawa views/i })).toBeInTheDocument();
     expect(screen.getByRole('contentinfo', { name: /application footer/i })).toBeInTheDocument();
-    expect(screen.getAllByText('AirNest').length).toBeGreaterThan(0);
+    expect(screen.getAllByText('Taaji Hawa').length).toBeGreaterThan(0);
   });
 });
 

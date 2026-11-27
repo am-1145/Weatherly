@@ -1,6 +1,6 @@
 // ============================================================
 // src/App.tsx
-// AirNest Application Shell with lazy-loaded domain views
+// Taaji Hawa Application Shell with lazy-loaded domain views
 // ============================================================
 
 import { memo, lazy, Suspense } from 'react';
@@ -71,7 +71,7 @@ const AppShell = memo(function AppShell() {
         className="border-t border-[var(--an-border)] bg-[var(--an-surface)] py-5 px-4 sm:px-6 text-xs text-[var(--an-ink-muted)]"
       >
         <div className="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-2">
-          <span>AirNest · Household Clean-Air &amp; Low-Emission Companion</span>
+          <span>Taaji Hawa · Household Clean-Air &amp; Low-Emission Companion</span>
           <span>Informational guidance only — not a substitute for medical advice or emergency alerts.</span>
         </div>
       </footer>
